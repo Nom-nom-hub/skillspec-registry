@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T23:10:00Z",
+  "skills": [
+    {"name": "code-reviewer", "version": "1.0.0", "role": "reviewer", "description": "Reviews diffs for defects, missing tests, and scope creep — mechanics first.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer", "scoreboard": null},
+    {"name": "test-writer", "version": "1.0.0", "role": "tester", "description": "Writes behavior-first tests before implementation, with edge-case coverage.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer", "scoreboard": null},
+    {"name": "implementer", "version": "1.0.0", "role": "implementer", "description": "Smallest-change implementation that matches existing style and stays in scope.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer", "scoreboard": null}
+  ]
+}
