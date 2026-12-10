@@ -27,8 +27,10 @@ If it isn't tested, it isn't a skill.
 
 ## Install in Freebuff (no terminal)
 
-**Discover (easiest):** Freebuff → Settings → Skills → Discover → search `Nom-nom-hub/skillspec` → Add the skills you want. They sync across web and Desktop and work in every project.
+**Upload (works today):** Freebuff → Settings → Skills → Upload → pick a skill ZIP from [skillspec/freebuff/exports](https://github.com/Nom-nom-hub/skillspec/tree/master/freebuff/exports) (or upload a single `SKILL.md` from `skills/<name>/`). Skills sync across web and Desktop and work in every project.
 
-**Upload:** Freebuff → Settings → Skills → Upload → pick a skill ZIP from [skillspec/freebuff/exports](https://github.com/Nom-nom-hub/skillspec/tree/master/freebuff/exports) (or upload a single `SKILL.md` from `skills/<name>/`).
+**Discover:** Freebuff → Settings → Skills → Discover → search `Nom-nom-hub/skillspec`. (Catalog indexing pending as of 2026-12-09 — Upload is the verified path until the repo appears.)
+
+**CLI agents:** `npx skills add Nom-nom-hub/skillspec` installs into `.agents/skills/` for Codebuff/Freebuff CLI projects.
 
 **Use:** type `/` in any chat — skills appear as slash commands (e.g. `/code-reviewer`), or just describe the task and Buff matches by description.
