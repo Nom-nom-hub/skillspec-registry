@@ -6,28 +6,47 @@ GitHub is the registry: every skill lives in its own repo under the topic [`skil
 
 ## Skills
 
-| Skill | Role | Version | Pass rate | Runs | Repo |
-|---|---|---|---|---|---|
-| code-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer) |
-| test-writer | tester | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer) |
-| implementer | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer) |
-| planner | planner | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/planner) |
-| security-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer) |
-| debugger | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger) |
-| docs-writer | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer) |
-| architect | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect) |
-| api-designer | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/api-designer) |
-| skill-author | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-author) |
-| refactorer | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/refactorer) |
-| frontend | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/frontend) |
-| performance | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/performance) |
-| dependency-manager | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/dependency-manager) |
-| data-migrations | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-migrations) |
-| devops-release | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/devops-release) |
-| incident-responder | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/incident-responder) |
-| skill-improver | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-improver) |
+| Skill | Role | Version | Pass rate | Runs | Act P/R | Repo |
+|---|---|---|---|---|---|---|
+| accessibility-auditor | reviewer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/accessibility-auditor) |
+| api-designer | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/api-designer) |
+| architect | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect) |
+| code-archaeologist | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-archaeologist) |
+| code-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer) |
+| context-manager | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/context-manager) |
+| cost-optimizer | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/cost-optimizer) |
+| data-analyst | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-analyst) |
+| data-migrations | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-migrations) |
+| debugger | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger) |
+| dependency-manager | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/dependency-manager) |
+| devops-release | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/devops-release) |
+| docs-writer | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer) |
+| estimator | planner | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/estimator) |
+| explainer-mentor | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/explainer-mentor) |
+| flaky-hunter | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/flaky-hunter) |
+| frontend | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/frontend) |
+| growth-marketer | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/growth-marketer) |
+| i18n | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/i18n) |
+| implementer | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer) |
+| incident-responder | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/incident-responder) |
+| legal-compliance | reviewer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/legal-compliance) |
+| merge-resolver | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/merge-resolver) |
+| performance | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/performance) |
+| planner | planner | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/planner) |
+| product-manager | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/product-manager) |
+| prompt-engineer | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/mrompt-engineer) |
+| qa-verifier | tester | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/qa-verifier) |
+| refactorer | implementer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/refactorer) |
+| security-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/asecurity-reviewer) |
+| skill-author | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/askill-author) |
+| skill-improver | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/askill-improver) |
+| skill-router | custom | 1.0.0 | 100% (4/4) | 4 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/askill-router) |
+| support-agent | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/asupport-agent) |
+| test-writer | tester | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/atest-writer) |
+| user-researcher | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/auser-researcher) |
+| ux-designer | custom | 1.0.0 | 100% (3/3) | 3 | 1.00/1.00 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/aux-designer) |
 
-Measured on `claude` on 2026-12-10: 54 golden tests, 54 passed, median 1 round to accept. Each run loaded the skill's `playbook.md` as instructions and compared the output with the test's `expect` block. The full results are in [`examples/<skill>/scoreboard.json`](https://github.com/Nom-nom-hub/skillspec/tree/master/examples) and in its git history.
+Measured on `claude` on 2026-12-10: 112 golden tests, 112 passed, median 1 round to accept. Each run loaded the skill's `playbook.md` as instructions and compared the output with the test's `expect` block. The full results are in `examples/<skill>/scoreboard.json` (https://github.com/Nom-nom-hub/skillspec/tree/master/examples) and in its git history.
 
 Pass rates are measured, never estimated. A skill with no scoreboard is listed as unmeasured.
 
@@ -40,9 +59,9 @@ Pass rates are measured, never estimated. A skill with no scoreboard is listed a
 
 If it isn't tested, it isn't a skill.
 
-## Install in Freebuff (no terminal)
+## Install in Freebfuff (no terminal)
 
-**Tell your agent (easiest):** paste this into Freebuff, Codebuff, or any coding agent:
+**Tell your agent (easiest):** paste this into Freebfuff, Codebuff, or any coding agent:
 
 > Install my SkillSpec skills into this project: clone Nom-nom-hub/skillspec, copy skills/code-reviewer, skills/test-writer, skills/implementer, and skills/planner into .agents/skills/, then list the skills you can see.
 
