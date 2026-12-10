@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-10T02:33:20Z",
+  "registry": "skillspec",
+  "version": "0.2",
   "skills": [
     {
       "name": "accessibility-auditor",
@@ -9,16 +9,15 @@
       "description": "Audits against WCAG: keyboard, screen reader, contrast, focus, semantic HTML, ARIA misuse.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/accessibility-auditor",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:28:18.365Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "api-designer",
@@ -27,16 +26,15 @@
       "description": "Designs APIs contract-first: resources, errors, versioning, backwards compatibility, deprecation paths.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/api-designer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.330Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "architect",
@@ -45,16 +43,15 @@
       "description": "Designs systems before code: constraints first, options with tradeoffs, decision records, smallest viable design.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.280Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "code-archaeologist",
@@ -63,16 +60,15 @@
       "description": "Reads before changing: traces history, finds why code exists, respects invariants, proposes minimal change.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-archaeologist",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:26:00.708Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "code-reviewer",
@@ -81,16 +77,15 @@
       "description": "Reviews diffs for defects, missing tests, and scope creep.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.899Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "context-manager",
@@ -99,16 +94,15 @@
       "description": "Manages context: relevance, freshness, dedup, token budget, provenance.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/context-manager",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:31:23.955Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "cost-optimizer",
@@ -117,16 +111,15 @@
       "description": "Optimizes cost: measure before cutting, quantify savings, avoid false economies, track regressions.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/cost-optimizer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:31:23.774Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "data-analyst",
@@ -135,16 +128,15 @@
       "description": "Analyzes metrics with denominators: define the metric first, avoid cohort/aggregate traps, honest significance, charts that do not lie.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-analyst",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:23:42.338Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "data-migrations",
@@ -153,16 +145,15 @@
       "description": "Schema changes done safely: reversible migrations, backfill, expand-contract, no premature drops.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-migrations",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.897Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "debugger",
@@ -171,16 +162,32 @@
       "description": "Reproduces, isolates, and fixes bugs with the smallest change, verified by a regression test.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.899Z"
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "dependency-manager",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Manages dependency upgrades and CVE triage by exploitability, not just severity score.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/dependency-manager",
+      "scoreboard": {
+        "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
     },
     {
       "name": "devops-release",
@@ -189,52 +196,49 @@
       "description": "CI/CD discipline: green pipeline, rollback plan, changelog and semver, verify the tagged tree.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/devops-release",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.897Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "docs-writer",
       "version": "1.0.0",
       "role": "custom",
-      "description": "Documents modules from code truth: runnable quickstarts and API reference from signatures.",
+      "description": "Writes documentation from code truth: runnable quickstarts, verified examples, and API reference derived from signatures.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.957Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "estimator",
       "version": "1.0.0",
       "role": "planner",
-      "description": "Estimates with honest sizing: breakdown, ranges, named unknowns.",
+      "description": "Estimates with honest sizing: breakdown, ranges not points, named unknowns, reference-class forecasting, track vs actual.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/estimator",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:23:42.280Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "explainer-mentor",
@@ -243,16 +247,15 @@
       "description": "Explains and mentors: level-appropriate, examples, check understanding, no jargon dumps.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/explainer-mentor",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:31:23.955Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "flaky-hunter",
@@ -261,16 +264,15 @@
       "description": "Hunts flaky tests: reproduce, isolate, fix root cause; never quarantine without diagnosis; track flake rate.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/flaky-hunter",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:26:00.708Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "frontend",
@@ -279,52 +281,32 @@
       "description": "Builds UI from the design's intent: accessibility, responsive states, no dead buttons.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/frontend",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.280Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "growth-marketer",
       "version": "1.0.0",
       "role": "custom",
-      "description": "Growth marketing: measurable experiments, funnel metrics, honest attribution, no dark
+      "description": "Growth marketing: measurable experiments, funnel metrics, honest attribution, no dark patterns.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/growth-marketer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:31:23.955Z"
-    },
-    {
-      "name": "incident-responder",
-      "version": "1.0.0",
-      "role": "custom",
-      "description": "Incident handling: mitigate first, diagnose second, communicate, blameless postmortem with action items.",
-      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/incident-responder",
-      "scoreboard": {
-        "passRate": 1,
-        "runs": 3,
-        "models": [
-          "claude"
-        ],
-        "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.897Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "i18n",
@@ -333,16 +315,49 @@
       "description": "Internationalizes: externalizes strings, locale-aware formats, pluralization, RTL, no hardcoded text.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/i18n",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:28:18.555Z"
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "implementer",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Implements the smallest change that satisfies acceptance criteria.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer",
+      "scoreboard": {
+        "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "incident-responder",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Incident handling: mitigate first, diagnose second, communicate, blameless postmortem with action items.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/incident-responder",
+      "scoreboard": {
+        "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
     },
     {
       "name": "legal-compliance",
@@ -351,34 +366,32 @@
       "description": "Reviews legal compliance: data handling, consent, retention, licensing, privacy by design, jurisdiction.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/legal-compliance",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:28:18.555Z"
+        "activationRecall": 1
+      }
     },
     {
-      "name": "merge-solver",
+      "name": "merge-resolver",
       "version": "1.0.0",
       "role": "implementer",
-      "description": "Resolves merge conflicts by factor: preserves both sides, tests after resolution.",
+      "description": "Resolves merge conflicts by intent: preserves both sides, tests after resolution.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/merge-resolver",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:26:00.708Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "performance",
@@ -387,52 +400,49 @@
       "description": "Optimizes with evidence: profile first, budget, one change at a time, prove improvement with numbers.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/performance",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.280Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "planner",
       "version": "1.0.0",
       "role": "planner",
-      "description": "Decomposes, goal into small set of verifiable implementation tasks.",
+      "description": "Decomposes a goal into a small set of verifiable implementation tasks.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/planner",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.280Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "product-manager",
       "version": "1.0.0",
       "role": "custom",
-      "description": "Scopes vague product asks into shippable MVP scope, user-value justification, and explicit non-goals.",
+      "description": "Turns vague asks into buildable scope: user, problem, stories with acceptance criteria, impact/effort prioritization, ruthless MVP cut, success metrics, explicit out-of-scope.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/product-manager",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:23:42.221Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "prompt-engineer",
@@ -441,16 +451,15 @@
       "description": "Engineers prompts: clear instructions, examples, constraints, evaluation, iteration.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/prompt-engineer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:31:23.955Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "qa-verifier",
@@ -459,16 +468,15 @@
       "description": "Independently verifies against the spec: adversarial tests, boundary enumeration, verdict with evidence.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/qa-verifier",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:26:00.708Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "refactorer",
@@ -477,34 +485,32 @@
       "description": "Makes behavior-preserving changes: tests green before and after, one refactor at a time, no feature smuggling.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/refactorer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.957Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "security-reviewer",
       "version": "1.0.0",
       "role": "reviewer",
-      "description": "Threat-first review of diffs for injection, auth bypass, secret leakage, and more.",
+      "description": "Reviews diffs for security defects: injection, auth bypass, secret leakage, unsafe deserialization, SSRF, path traversal, and dependency risk.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.899Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "skill-author",
@@ -513,16 +519,15 @@
       "description": "Writes SkillSpec skills to standard: complete frontmatter, playbook with doctrine and failure modes, discriminating tests.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-author",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.957Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "skill-improver",
@@ -531,16 +536,15 @@
       "description": "Improves a skill from scoreboard failure codes: minimal playbook patch, re-score, keep only if pass rate holds.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-improver",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:15.897Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "skill-router",
@@ -549,16 +553,15 @@
       "description": "Always-on dispatcher: scans the installed skill index before acting and loads any matching skill instead of improvising.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-router",
       "scoreboard": {
-        "passRate": 1,
         "runs": 4,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.957Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "support-agent",
@@ -567,16 +570,15 @@
       "description": "Handles support: triage, empathetic response, escalate appropriately, document, avoid over-promising.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/support-agent",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:28:18.555Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "test-writer",
@@ -585,16 +587,15 @@
       "description": "Writes tests from acceptance criteria before implementation.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:21:14.957Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "user-researcher",
@@ -603,16 +604,15 @@
       "description": "Grounds decisions in evidence: interview synthesis, behavior vs stated preference, sample-size honesty, findings tied to decisions.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/user-researcher",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:23:42.280Z"
+        "activationRecall": 1
+      }
     },
     {
       "name": "ux-designer",
@@ -621,16 +621,15 @@
       "description": "Designs UX from user journeys: flows before pixels, wireframe logic, usability heuristics, empty/error/loading states, named rationale.",
       "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/ux-designer",
       "scoreboard": {
-        "passRate": 1,
         "runs": 3,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
         "models": [
           "claude"
         ],
         "activationPrecision": 1,
-        "activationRecall": 1,
-        "activationRuns": 5
-      },
-      "updatedAt": "2026-12-10T02:23:42.221Z"
+        "activationRecall": 1
+      }
     }
   ]
 }
