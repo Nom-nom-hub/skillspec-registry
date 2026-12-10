@@ -15,8 +15,19 @@ GitHub is the registry: every skill lives in its own repo under the topic [`skil
 | security-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer) |
 | debugger | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger) |
 | docs-writer | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer) |
+| architect | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect) |
+| api-designer | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/api-designer) |
+| skill-author | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-author) |
+| refactorer | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/refactorer) |
+| frontend | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/frontend) |
+| performance | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/performance) |
+| dependency-manager | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/dependency-manager) |
+| data-migrations | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-migrations) |
+| devops-release | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/devops-release) |
+| incident-responder | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/incident-responder) |
+| skill-improver | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-improver) |
 
-Measured on `claude` on 2026-12-10: 21 golden tests, 21 passed, median 1 round to accept. Each run loaded the skill's `playbook.md` as instructions and compared the output with the test's `expect` block. The full results are in [`examples/<skill>/scoreboard.json`](https://github.com/Nom-nom-hub/skillspec/tree/master/examples) and in its git history.
+Measured on `claude` on 2026-12-10: 54 golden tests, 54 passed, median 1 round to accept. Each run loaded the skill's `playbook.md` as instructions and compared the output with the test's `expect` block. The full results are in [`examples/<skill>/scoreboard.json`](https://github.com/Nom-nom-hub/skillspec/tree/master/examples) and in its git history.
 
 Pass rates are measured, never estimated. A skill with no scoreboard is listed as unmeasured.
 

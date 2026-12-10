@@ -1,13 +1,276 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T01:51:30Z",
+  "updatedAt": "2026-12-10T02:15:00Z",
   "skills": [
-    {"name": "code-reviewer", "version": "1.0.0", "role": "reviewer", "description": "Reviews diffs for defects, missing tests, and scope creep — mechanics first.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:12:06.170Z"},
-    {"name": "test-writer", "version": "1.0.0", "role": "tester", "description": "Writes behavior-first tests before implementation, with edge-case coverage.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:12:06.248Z"},
-    {"name": "implementer", "version": "1.0.0", "role": "implementer", "description": "Smallest-change implementation that matches existing style and stays in scope.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:12:06.334Z"},
-    {"name": "planner", "version": "1.0.0", "role": "planner", "description": "Decomposes a goal into a small set of verifiable implementation tasks.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/planner", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:51:30.411Z"},
-    {"name": "security-reviewer", "version": "1.0.0", "role": "reviewer", "description": "Threat-first review of diffs for injection, auth bypass, secret leakage, and more.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:41:28.471Z"},
-    {"name": "debugger", "version": "1.0.0", "role": "implementer", "description": "Reproduces, isolates, and fixes bugs with the smallest change, verified by a regression test.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:41:28.570Z"},
-    {"name": "docs-writer", "version": "1.0.0", "role": "custom", "description": "Documents modules from code truth: runnable quickstarts and API reference from signatures.", "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer", "scoreboard": {"passRate": 1, "runs": 3, "models": ["claude"]}, "updatedAt": "2026-12-10T01:41:28.659Z"}
+    {
+      "name": "code-reviewer",
+      "version": "1.0.0",
+      "role": "reviewer",
+      "description": "Reviews diffs for defects, missing tests, and scope creep \u2014 mechanics first.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:12:06.170Z"
+    },
+    {
+      "name": "test-writer",
+      "version": "1.0.0",
+      "role": "tester",
+      "description": "Writes behavior-first tests before implementation, with edge-case coverage.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:12:06.248Z"
+    },
+    {
+      "name": "implementer",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Smallest-change implementation that matches existing style and stays in scope.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:12:06.334Z"
+    },
+    {
+      "name": "planner",
+      "version": "1.0.0",
+      "role": "planner",
+      "description": "Decomposes a goal into a small set of verifiable implementation tasks.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/planner",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:51:30.411Z"
+    },
+    {
+      "name": "security-reviewer",
+      "version": "1.0.0",
+      "role": "reviewer",
+      "description": "Threat-first review of diffs for injection, auth bypass, secret leakage, and more.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:41:28.471Z"
+    },
+    {
+      "name": "debugger",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Reproduces, isolates, and fixes bugs with the smallest change, verified by a regression test.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:41:28.570Z"
+    },
+    {
+      "name": "docs-writer",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Documents modules from code truth: runnable quickstarts and API reference from signatures.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T01:41:28.659Z"
+    },
+    {
+      "name": "architect",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Designs systems before code: constraints first, options with tradeoffs, decision records, smallest viable design.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:03:08.440Z"
+    },
+    {
+      "name": "api-designer",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Designs APIs contract-first: resources, errors, versioning, backwards compatibility, deprecation paths.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/api-designer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:03:08.543Z"
+    },
+    {
+      "name": "skill-author",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Writes SkillSpec skills to standard: complete frontmatter, playbook with doctrine and failure modes, discriminating tests.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-author",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:03:08.644Z"
+    },
+    {
+      "name": "refactorer",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Makes behavior-preserving changes: tests green before and after, one refactor at a time, no feature smuggling.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/refactorer",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:06:20.580Z"
+    },
+    {
+      "name": "frontend",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Builds UI from the design's intent: accessibility, responsive states, no dead buttons.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/frontend",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:06:20.696Z"
+    },
+    {
+      "name": "performance",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Optimizes with evidence: profile first, budget, one change at a time, prove improvement with numbers.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/performance",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:06:20.825Z"
+    },
+    {
+      "name": "dependency-manager",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Manages dependency upgrades and CVE triage by exploitability, not just severity score.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/dependency-manager",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:06:20.722Z"
+    },
+    {
+      "name": "data-migrations",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Schema changes done safely: reversible migrations, backfill, expand-contract, no premature drops.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/data-migrations",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:09:18.347Z"
+    },
+    {
+      "name": "devops-release",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "CI/CD discipline: green pipeline, rollback plan, changelog and semver, verify the tagged tree.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/devops-release",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:09:18.457Z"
+    },
+    {
+      "name": "incident-responder",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Incident handling: mitigate first, diagnose second, communicate, blameless postmortem with action items.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/incident-responder",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:09:18.586Z"
+    },
+    {
+      "name": "skill-improver",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Improves a skill from scoreboard failure codes: minimal playbook patch, re-score, keep only if pass rate holds.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-improver",
+      "scoreboard": {
+        "passRate": 1,
+        "runs": 3,
+        "models": [
+          "claude"
+        ]
+      },
+      "updatedAt": "2026-12-10T02:09:18.703Z"
+    }
   ]
 }
