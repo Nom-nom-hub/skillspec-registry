@@ -1,1 +1,226 @@
-NEED_INDEX_BASE64
+     "activationRecall": 1
+      }
+    },
+    {
+      "name": "planner",
+      "version": "1.0.0",
+      "role": "planner",
+      "description": "Decomposes a goal into a small set of verifiable implementation tasks.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/planner",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "product-manager",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Turns vague asks into buildable scope: user, problem, stories with acceptance criteria, impact/effort prioritization, ruthless MVP cut, success metrics, explicit out-of-scope.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "prompt-engineer",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Engineers prompts: clear instructions, examples, constraints, evaluation, iteration.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/prompt-engineer",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "qa-verifier",
+      "version": "1.0.0",
+      "role": "tester",
+      "description": "Independently verifies against the spec: adversarial tests, boundary enumeration, verdict with evidence.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/qa-verifier",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "refactorer",
+      "version": "1.0.0",
+      "role": "implementer",
+      "description": "Makes behavior-preserving changes: tests green before and after, one refactor at a time, no feature smuggling.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/refactorer",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "security-reviewer",
+      "version": "1.0.0",
+      "role": "reviewer",
+      "description": "Reviews diffs for security defects: injection, auth bypass, secret leakage, unsafe deserialization, SSRF, path traversal, and dependency risk.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "skill-author",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Writes SkillSpec skills to standard: complete frontmatter, playbook with doctrine and failure modes, discriminating tests.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/architect",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "skill-improver",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Improves a skill from scoreboard failure codes: minimal playbook patch, re-score, keep only if pass rate holds.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-improver",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "skill-router",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Always-on dispatcher: scans the installed skill index before acting and loads any matching skill instead of improvising.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/skill-router",
+      "scoreboard": {
+        "runs": 6,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "support-agent",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Handles support: triage, empathetic response, escalate appropriately, document, avoid over-promising.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/support-agent",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "test-writer",
+      "version": "1.0.0",
+      "role": "tester",
+      "description": "Writes tests from acceptance criteria before implementation.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "user-researcher",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Grounds decisions in evidence: interview synthesis, behavior vs stated preference, sample-size honesty, findings tied to decisions.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/user-researcher",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    },
+    {
+      "name": "ux-designer",
+      "version": "1.0.0",
+      "role": "custom",
+      "description": "Designs UX from user journeys: flows before pixels, wireframe logic, usability heuristics, empty/error/loading states, named rationale.",
+      "repo": "https://github.com/Nom-nom-hub/skillspec/tree/master/examples/ux-designer",
+      "scoreboard": {
+        "runs": 5,
+        "passRate": 1,
+        "medianRoundsToAccept": 1,
+        "models": [
+          "claude"
+        ],
+        "activationPrecision": 1,
+        "activationRecall": 1
+      }
+    }
+  ]
+}
