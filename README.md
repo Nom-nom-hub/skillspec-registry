@@ -11,8 +11,11 @@ GitHub is the registry: every skill lives in its own repo under the topic [`skil
 | code-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/code-reviewer) |
 | test-writer | tester | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/test-writer) |
 | implementer | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/implementer) |
+| security-reviewer | reviewer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/security-reviewer) |
+| debugger | implementer | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/debugger) |
+| docs-writer | custom | 1.0.0 | 100% (3/3) | 3 | [Nom-nom-hub/skillspec](https://github.com/Nom-nom-hub/skillspec/tree/master/examples/docs-writer) |
 
-Measured on `claude` on 2026-12-10: 9 golden tests, 9 passed, median 1 round to accept. Each run loaded the skill's `playbook.md` as instructions and compared the output with the test's `expect` block. The full results are in [`examples/<skill>/scoreboard.json`](https://github.com/Nom-nom-hub/skillspec/tree/master/examples) and in its git history.
+Measured on `claude` on 2026-12-10: 18 golden tests, 18 passed, median 1 round to accept. Each run loaded the skill's `playbook.md` as instructions and compared the output with the test's `expect` block. The full results are in [`examples/<skill>/scoreboard.json`](https://github.com/Nom-nom-hub/skillspec/tree/master/examples) and in its git history.
 
 Pass rates are measured, never estimated. A skill with no scoreboard is listed as unmeasured.
 
