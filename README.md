@@ -24,3 +24,11 @@ Pass rates are measured, never estimated. A skill with no scoreboard is listed a
 4. Open a PR here adding your `skillspec registry-entry` JSON to `index.json` and a row above.
 
 If it isn't tested, it isn't a skill.
+
+## Install in Freebuff (no terminal)
+
+**Discover (easiest):** Freebuff → Settings → Skills → Discover → search `Nom-nom-hub/skillspec` → Add the skills you want. They sync across web and Desktop and work in every project.
+
+**Upload:** Freebuff → Settings → Skills → Upload → pick a skill ZIP from [skillspec/freebuff/exports](https://github.com/Nom-nom-hub/skillspec/tree/master/freebuff/exports) (or upload a single `SKILL.md` from `skills/<name>/`).
+
+**Use:** type `/` in any chat — skills appear as slash commands (e.g. `/code-reviewer`), or just describe the task and Buff matches by description.
