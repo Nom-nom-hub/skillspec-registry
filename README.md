@@ -27,7 +27,13 @@ If it isn't tested, it isn't a skill.
 
 ## Install in Freebuff (no terminal)
 
-**Upload (works today):** Freebuff → Settings → Skills → Upload → pick a skill ZIP from [skillspec/freebuff/exports](https://github.com/Nom-nom-hub/skillspec/tree/master/freebuff/exports) (or upload a single `SKILL.md` from `skills/<name>/`). Skills sync across web and Desktop and work in every project.
+**Tell your agent (easiest):** paste this into Freebuff, Codebuff, or any coding agent:
+
+> Install my SkillSpec skills into this project: clone Nom-nom-hub/skillspec, copy skills/code-reviewer, skills/test-writer, skills/implementer, and skills/planner into .agents/skills/, then list the skills you can see.
+
+Verified working 2026-12-09 — the agent installs them itself.
+
+**Upload:** Freebuff → Settings → Skills → Upload → pick a skill ZIP from [skillspec/freebuff/exports](https://github.com/Nom-nom-hub/skillspec/tree/master/freebuff/exports) (or upload a single `SKILL.md` from `skills/<name>/`). Skills sync across web and Desktop and work in every project.
 
 **Discover:** Freebuff → Settings → Skills → Discover → search `Nom-nom-hub/skillspec`. (Catalog indexing pending as of 2026-12-09 — Upload is the verified path until the repo appears.)
 
